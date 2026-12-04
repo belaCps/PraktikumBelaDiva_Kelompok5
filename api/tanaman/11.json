@@ -1,0 +1,11 @@
+{
+  "id": 11,
+  "nama": "Kacang Panjang",
+  "jenis": "Sayuran",
+  "petak": "Petak D3, Kebun Asrama",
+  "tanggalTanam": "2026-11-02",
+  "penanggungJawab": "Bela",
+  "status": "Dipanen",
+  "hasilKg": 2.0,
+  "dibuatPada": "2026-11-02"
+}

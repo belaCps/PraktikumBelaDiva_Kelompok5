@@ -1,0 +1,11 @@
+{
+  "id": 9,
+  "nama": "Pare",
+  "jenis": "Sayuran",
+  "petak": "Petak D2, Kebun Asrama",
+  "tanggalTanam": "2026-10-20",
+  "penanggungJawab": "Bela",
+  "status": "Tumbuh",
+  "tinggiCm": 120,
+  "dibuatPada": "2026-10-20"
+}

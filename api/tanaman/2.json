@@ -1,0 +1,11 @@
+{
+  "id": 2,
+  "nama": "Kangkung",
+  "jenis": "Sayuran",
+  "petak": "Petak B1, Kebun Embung",
+  "tanggalTanam": "2026-11-25",
+  "penanggungJawab": "Divania",
+  "status": "Tumbuh",
+  "tinggiCm": 35,
+  "dibuatPada": "2026-11-25"
+}

@@ -1,0 +1,11 @@
+{
+  "id": 10,
+  "nama": "Timun Suri",
+  "jenis": "Buah",
+  "petak": "Petak A4, Kebun Gedung F",
+  "tanggalTanam": "2026-11-15",
+  "penanggungJawab": "Divania",
+  "status": "Tumbuh",
+  "tinggiCm": 40,
+  "dibuatPada": "2026-11-15"
+}
