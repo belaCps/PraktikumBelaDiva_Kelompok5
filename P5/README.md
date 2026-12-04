@@ -40,14 +40,11 @@ flowchart TD
 
 ## Screenshot Aplikasi
 
-### 1. Beranda
-<img src="ssberanda.png" width="300">
+## Screenshot Aplikasi
 
-### 2. Form
-<img src="ssform.png" width="300">
-
-### 3. Profil
-<img src="ssprofil.png" width="300">
-
-### 4. Asisten
-<img src="ssasisten.png" width="300">
+<p align="center">
+  <img src="./ssberanda.png" width="250" alt="Beranda">
+  <img src="./ssform.png" width="250" alt="Form">
+  <img src="./ssprofil.png" width="250" alt="Profil">
+  <img src="./ssasisten.png" width="250" alt="Asisten">
+</p>
