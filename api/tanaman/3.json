@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "nama": "Bayam Hijau",
+  "jenis": "Sayuran",
+  "petak": "Petak B2, Kebun Embung",
+  "tanggalTanam": "2026-11-10",
+  "penanggungJawab": "Divania",
+  "status": "Dipanen",
+  "hasilKg": 1.2,
+  "dibuatPada": "2026-11-10"
+}

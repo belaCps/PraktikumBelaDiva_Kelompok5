@@ -1,0 +1,25 @@
+package com.example.jurnalkebunkampus.ui
+
+// Satu data class untuk seluruh layar form
+data class FormTanamanUiState(
+    val nama: String = "",
+    val jenis: String = "",
+    val petak: String = "",
+    val tanggalTanam: String = "",
+    val penanggungJawab: String = "",
+    val sedangMenyimpan: Boolean = false,
+    val tersimpan: Boolean = false
+) {
+    // Format tanggal harus yyyy-MM-dd supaya urutan di layar daftar tetap benar
+    val tanggalValid: Boolean
+        get() = Regex("""\d{4}-\d{2}-\d{2}""").matches(tanggalTanam)
+
+    // Dihitung dari nilai lain, tidak disimpan sendiri
+    val bisaSimpan: Boolean
+        get() = nama.isNotBlank() &&
+                jenis.isNotBlank() &&
+                petak.isNotBlank() &&
+                penanggungJawab.isNotBlank() &&
+                tanggalValid &&
+                !sedangMenyimpan
+}

@@ -1,3 +1,41 @@
+
+# JurnalKebunKampus
+
+Aplikasi jurnal kebun kampus untuk mencatat dan memantau tanaman di kebun kampus.
+
+Dibangun dengan Kotlin Multiplatform dan Compose Multiplatform (Android dan Desktop).
+
+**Tema:** (nomor tema) - JurnalKebunKampus  
+**Kelompok:** 5
+
+## Anggota
+
+| Nama | NIM | Peran |
+|---|---|---|
+| Bela Citra Permata Sari | 124140051 | Ketua |
+| Divania Rosanti Carfiogriffa Munthe | 124140027 | Anggota |
+
+## Isi Repository
+
+| Folder | Isi |
+|---|---|
+| P1 | Kerangka aplikasi KMP (Android + desktop) |
+| P2 | Model data, coroutines, dan Flow |
+| P3–P6 | Pengembangan aplikasi sesuai pertemuan |
+| P7 | Penyimpanan lokal dan offline-first |
+
+## Tangkapan Layar (P1)
+
+| Android | Desktop |
+|---|---|
+| ![Android](androidp1.png) | ![Desktop](dekstopp1.png) |
+
+## Tangkapan Layar (P2)
+
+![Screenshot P2](p2.png)
+
+---
+
 # P7 - Penyimpanan Lokal dan Offline-first
 
 JurnalKebunKampus sekarang menyimpan daftar tanaman dan draf form di perangkat dengan SQLDelight.
@@ -12,7 +50,7 @@ JurnalKebunKampus sekarang menyimpan daftar tanaman dan draf form di perangkat d
 
 ## Alur offline-first
 
-```
+```text
 Server --(Ktor, segarkan)--> SQLDelight (kebun.db) --(Flow)--> ViewModel --> Layar
 ```
 
@@ -25,13 +63,15 @@ Server --(Ktor, segarkan)--> SQLDelight (kebun.db) --(Flow)--> ViewModel --> Lay
 
 Mengirim tanaman baru tetap butuh internet. Saat offline, kirim gagal dan isian tetap ada sebagai draf.
 
-## Tangkapan layar
+## Tangkapan layar P7
 
 | Daftar saat mode pesawat | Draf kembali setelah aplikasi dibuka ulang |
 |---|---|
 | ![Daftar mode pesawat](p7-offline.png) | ![Draf](p7-draf.png) |
 
-## Cara menjalankan
+## Cara Menjalankan
 
-- Android: pilih konfigurasi `androidApp`, lalu Run
-- Desktop: `./gradlew :desktopApp:run` (database di folder `.jurnalkebunkampus` pada home pengguna)
+Buka folder pertemuan (misalnya `P1`) di Android Studio, lalu:
+
+- Android: pilih konfigurasi `androidApp`, lalu Run.
+- Desktop: `./gradlew :desktopApp:run` (database di folder `.jurnalkebunkampus` pada home pengguna).

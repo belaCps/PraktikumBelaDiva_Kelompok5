@@ -1,0 +1,11 @@
+{
+  "id": 4,
+  "nama": "Tomat Cherry",
+  "jenis": "Buah",
+  "petak": "Petak A1, Kebun Gedung F",
+  "tanggalTanam": "2026-10-28",
+  "penanggungJawab": "Bela",
+  "status": "Tumbuh",
+  "tinggiCm": 60,
+  "dibuatPada": "2026-10-28"
+}
