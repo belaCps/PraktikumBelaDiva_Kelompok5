@@ -10,8 +10,8 @@ Dibangun dengan Kotlin Multiplatform dan Compose Multiplatform (Android dan Desk
 
 | Nama | NIM | Peran |
 |---|---|---|
-| Divania Rosanti Carviogriffa Munthe | 124140027 | Ketua |
-| Bela Citra Permata Sari | 124140051 | Anggota |
+| Bela Citra Permata Sari | 124140051 | Ketua |
+| Divania Rosanti Carviogriffa Munthe | 124140027 | Anggota |
 
 ## Isi Repository
 
