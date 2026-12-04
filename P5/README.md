@@ -36,6 +36,11 @@ flowchart TD
 
 ## Tangkapan layar
 
-| Beranda | Detail | Form | Asisten | Profil |
-|---|---|---|---|---|
-| ![Beranda](p5-beranda.png) | ![Detail](p5-detail.png) | ![Form](p5-form.png) | ![Asisten](p5-asisten.png) | ![Profil](p5-profil.png) |
+## Screenshot Aplikasi
+
+<p align="center">
+  <img src="ssberanda.png" width="200">
+  <img src="ssform.png" width="200">
+  <img src="ssprofil.png" width="200">
+  <img src="ssasisten.png" width="200">
+</p>
