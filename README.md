@@ -26,6 +26,8 @@ Dibangun dengan Kotlin Multiplatform dan Compose Multiplatform (Android dan Desk
 |---|---|
 | ![Android](androidp1.png) | ![Desktop](dekstopp1.png) |
 
+## Tangkapan Layar (P2)
+| !(p2.png) |
 ## Cara Menjalankan
 
 Buka folder pertemuan (misalnya `P1`) di Android Studio, lalu:
