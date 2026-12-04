@@ -1,0 +1,31 @@
+CREATE TABLE TanamanEntity (
+  id INTEGER NOT NULL PRIMARY KEY,
+  nama TEXT NOT NULL,
+  jenis TEXT NOT NULL,
+  petak TEXT NOT NULL,
+  tanggalTanam TEXT NOT NULL,
+  penanggungJawab TEXT NOT NULL,
+  status TEXT NOT NULL,
+  fotoUrl TEXT,
+  tinggiCm INTEGER,
+  hasilKg REAL,
+  lokal INTEGER NOT NULL -- 1 = dikirim dari perangkat ini, 0 = dari server
+);
+
+semua:
+SELECT * FROM TanamanEntity
+ORDER BY id DESC;
+
+byId:
+SELECT * FROM TanamanEntity WHERE id = ?;
+
+simpan:
+INSERT OR REPLACE INTO TanamanEntity
+VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);
+
+hapusSemua:
+DELETE FROM TanamanEntity;
+
+-- Dipakai saat menyegarkan: kiriman dari perangkat ini tidak ikut terhapus.
+hapusDariServer:
+DELETE FROM TanamanEntity WHERE lokal = 0;
