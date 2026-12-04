@@ -1,0 +1,2 @@
+# Salin jadi local.properties lalu isi kuncinya. local.properties tidak ikut ke Git.
+GEMINI_API_KEY = isi-kunci-dari-aistudio
