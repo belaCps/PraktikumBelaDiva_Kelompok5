@@ -24,7 +24,7 @@ Dibangun dengan Kotlin Multiplatform dan Compose Multiplatform (Android dan Desk
 
 | Android | Desktop |
 |---|---|
-| ![Android](P1/screenshot/androidp1.png) | ![Desktop](P1/screenshot/desktopp1.png) |
+| ![Android](androidp1.png) | ![Desktop](dekstopp1.png) |
 
 ## Cara Menjalankan
 
