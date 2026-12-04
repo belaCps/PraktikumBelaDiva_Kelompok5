@@ -1,11 +1,34 @@
-# JurnalKebunKampus - Kelompok 5
+# JurnalKebunKampus
+
+Aplikasi jurnal kebun kampus untuk mencatat dan memantau tanaman di kebun kampus.
+Dibangun dengan Kotlin Multiplatform dan Compose Multiplatform (Android dan Desktop).
+
+**Tema:** (nomor tema) - JurnalKebunKampus
+**Kelompok:** 5
+
+## Anggota
+
+| Nama | NIM | Peran |
+|---|---|---|
+| Divania Rosanti Carviogriffa Munthe | 124140027 | Ketua |
+| Bela Citra Permata Sari | 124140051 | Anggota |
+
+## Isi Repository
 
 | Folder | Isi |
 |---|---|
 | P1 | Kerangka aplikasi KMP (Android + desktop) |
 | P2 | Model data, coroutines, dan Flow |
 
-## Anggota
-| Nama | NIM | Peran |
-|---|---|---|
-| ... | ... | Ketua |
+## Tangkapan Layar (P1)
+
+| Android | Desktop |
+|---|---|
+| ![Android](P1/screenshot/android.png) | ![Desktop](P1/screenshot/desktop.png) |
+
+## Cara Menjalankan
+
+Buka folder pertemuan (misalnya `P1`) di Android Studio, lalu:
+
+- Android: pilih konfigurasi `androidApp`, lalu Run
+- Desktop: `./gradlew :desktopApp:run`
